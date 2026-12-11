@@ -16,9 +16,9 @@ const marbleProducts = [
     name: "مغسلة معلقة رخام أسود معرق مع مرآة دائرية مضيئة",
     marbleBadge: "رخام أسود بعروق بيضاء",
     marbleType: "رخام أسود طبيعي بعروق بيضاء",
-    image: "assets/products/prod-1.jpg",
+    image: "assets/products/prod-1.webp",
     gallery: [
-      "assets/products/prod-1.jpg"
+      "assets/products/prod-1.webp"
     ],
     focus: "center center",
     shortDesc: "مغسلة جدارية عائمة من الرخام الأسود الفاخر بعروق بيضاء طبيعية، مزودة بحوض مدمج ومرآة دائرية بإضاءة خلفية دافئة مع رف سفلي عائم.",
@@ -44,9 +44,9 @@ const marbleProducts = [
     name: "كاونتر وبار كافيهات رخام أبيض بتطعيمات ذهبية",
     marbleBadge: "رخام أبيض بعروق ذهبية",
     marbleType: "رخام أبيض طبيعي بعروق ذهبية ورمادية",
-    image: "assets/products/prod-2.jpg",
+    image: "assets/products/prod-2.webp",
     gallery: [
-      "assets/products/prod-2.jpg"
+      "assets/products/prod-2.webp"
     ],
     focus: "center center",
     shortDesc: "كاونتر استقبال وخدمة مخصص للمقاهي والمطاعم من الرخام الأبيض المعرق بلمسات ذهبية، مصمم بمسارات خدمة متكاملة وتفاصيل فاخرة.",
@@ -72,9 +72,9 @@ const marbleProducts = [
     name: "طاولة طعام دائرية رخام أبيض بقاعدة أسطوانية مضلعة",
     marbleBadge: "رخام أبيض عاجي معرق",
     marbleType: "رخام أبيض عاجي طبيعي معرق",
-    image: "assets/products/prod-3.jpg",
+    image: "assets/products/prod-3.webp",
     gallery: [
-      "assets/products/prod-3.jpg"
+      "assets/products/prod-3.webp"
     ],
     focus: "center center",
     shortDesc: "طاولة سفرة دائرية فخمة بسطح رخامي مصقول وقاعدة أسطوانية ضخمة بتضليع رأسي منحوت يمنح مساحة الطعام طابعاً معمارياً مهيباً.",
@@ -100,9 +100,9 @@ const marbleProducts = [
     name: "مغسلة مزدوجة معلقة رخام أبيض بحوضين مدمجين ورف سفلي",
     marbleBadge: "رخام أبيض بعروق ذهبية",
     marbleType: "رخام أبيض طبيعي معرق بالذهب والرمادي",
-    image: "assets/products/prod-4.jpg",
+    image: "assets/products/prod-4.webp",
     gallery: [
-      "assets/products/prod-4.jpg"
+      "assets/products/prod-4.webp"
     ],
     focus: "center center",
     shortDesc: "مغسلة فندقية مزدوجة منحوتة من الرخام الأبيض الفاخر بحوضين مدمجين بانسيابية، مع رف تخزين سفلي ممتد وإطار مرآة ذهبي بإضاءة خفية.",
@@ -128,9 +128,9 @@ const marbleProducts = [
     name: "مغسلة مزدوجة رمادية معلقة بواجهة مضلعة وإضاءة LED",
     marbleBadge: "رخام رمادي فاتح",
     marbleType: "رخام رمادي فاتح طبيعي",
-    image: "assets/products/prod-5.jpg",
+    image: "assets/products/prod-5.webp",
     gallery: [
-      "assets/products/prod-5.jpg"
+      "assets/products/prod-5.webp"
     ],
     focus: "center center",
     shortDesc: "تصميم يجمع بين الرخام الرمادي الفاتح والواجهة المضلعة المضاءة بشريط LED خفي، يضم حوضين مدمجين ورفاً سفلياً مع مرآتين بإطار ذهبي.",
@@ -156,9 +156,9 @@ const marbleProducts = [
     name: "مغسلة ترافرتين رمادي معلقة بتصميم متدرج وإضاءة مخفية",
     marbleBadge: "ترافرتين رمادي فضي",
     marbleType: "حجر ترافرتين رمادي فضي طبيعي",
-    image: "assets/products/prod-6.jpg",
+    image: "assets/products/prod-6.webp",
     gallery: [
-      "assets/products/prod-6.jpg"
+      "assets/products/prod-6.webp"
     ],
     focus: "center center",
     shortDesc: "مغسلة منحوتة من حجر الترافرتين الرمادي بتعريقاته الأفقية، تتميز بتصميم متدرج مبتكر مع شق إضاءة LED مدمج وحوض حفر داخلي ناعم.",
@@ -184,9 +184,9 @@ const marbleProducts = [
     name: "طاولة قهوة مربعة منخفضة رخام عنابي داكن عالي اللمعان",
     marbleBadge: "رخام عنابي داكن",
     marbleType: "رخام عنابي داكن طبيعي بعروق بيضاء",
-    image: "assets/products/prod-7.jpg",
+    image: "assets/products/prod-7.webp",
     gallery: [
-      "assets/products/prod-7.jpg"
+      "assets/products/prod-7.webp"
     ],
     focus: "center center",
     shortDesc: "طاولة ضيافة مركزية منخفضة من الرخام العنابي الملكي المصقول بعروق بيضاء دقيقة، مقسمة هندسياً لأربعة أجزاء متناسقة تعكس فخامة المجالس.",
@@ -212,9 +212,9 @@ const marbleProducts = [
     name: "طقم طاولتي خدمة أسطوانية متداخلة رخام أسود وأبيض",
     marbleBadge: "رخام أسود وأبيض معرق",
     marbleType: "رخام طبيعي أسود وأبيض معرق",
-    image: "assets/products/prod-8.jpg",
+    image: "assets/products/prod-8.webp",
     gallery: [
-      "assets/products/prod-8.jpg"
+      "assets/products/prod-8.webp"
     ],
     focus: "center center",
     shortDesc: "ثنائي طاولات جانبية أسطوانية بتصميم متداخل يجمع بين تباين الرخام الأسود المعرق والرخام الأبيض الذهبي، خيار مثالي لزوايا الصالونات والمجالس.",
@@ -240,9 +240,9 @@ const marbleProducts = [
     name: "كاونتر استقبال مكتبي رخام أبيض بتطعيم ذهبي ومكتب مدمج",
     marbleBadge: "رخام أبيض بعروق ذهبية",
     marbleType: "رخام أبيض طبيعي بعروق ذهبية ورمادية",
-    image: "assets/products/prod-9.jpg",
+    image: "assets/products/prod-9.webp",
     gallery: [
-      "assets/products/prod-9.jpg"
+      "assets/products/prod-9.webp"
     ],
     focus: "center center",
     shortDesc: "كاونتر استقبال فاخر للشركات والمباني الإدارية من الرخام الأبيض ذي العروق الذهبية، يتضمن مكتب عمل مدمجاً بكسوة متصلة وإضاءة سفلية مخفية.",
@@ -268,9 +268,9 @@ const marbleProducts = [
     name: "كاونتر بار ضيافة رخام أسود مع جدارية أونيكس مضيئة",
     marbleBadge: "رخام أسود وأونيكس مضيء",
     marbleType: "رخام أسود طبيعي مع حجر أونيكس شفاف مضيء",
-    image: "assets/products/prod-10.jpg",
+    image: "assets/products/prod-10.webp",
     gallery: [
-      "assets/products/prod-10.jpg"
+      "assets/products/prod-10.webp"
     ],
     focus: "center center",
     shortDesc: "كاونتر بار ومشروبات راقٍ من الرخام الأسود الفاخر مدعم بإكسسوارات نحاسية ذهبية ومسند قدم متصل، متناغم مع خلفية حجر الأونيكس الطبيعي المضيء.",
@@ -296,9 +296,9 @@ const marbleProducts = [
     name: "مغسلة معلقة رخام أبيض بمرآة بيضاوية ورف سفلي",
     marbleBadge: "رخام أبيض بعروق ذهبية",
     marbleType: "رخام أبيض طبيعي معرق بالذهب",
-    image: "assets/products/prod-11.jpg",
+    image: "assets/products/prod-11.webp",
     gallery: [
-      "assets/products/prod-11.jpg"
+      "assets/products/prod-11.webp"
     ],
     focus: "center center",
     shortDesc: "مغسلة جدارية مفردة بسطح من الرخام الأبيض الموشح بالذهب، تتميز بحوض شطف منحدر ومرآة طولية بيضاوية محاطة بإنارة جدارية رأسية ناعمة.",
@@ -324,9 +324,9 @@ const marbleProducts = [
     name: "طاولة قهوة أسطوانية مصمتة من حجر الترافرتين الكريمي",
     marbleBadge: "حجر ترافرتين كريمي",
     marbleType: "حجر ترافرتين كريمي طبيعي",
-    image: "assets/products/prod-12.jpg",
+    image: "assets/products/prod-12.webp",
     gallery: [
-      "assets/products/prod-12.jpg"
+      "assets/products/prod-12.webp"
     ],
     focus: "center center",
     shortDesc: "طاولة قهوة أسطوانية مصمتة من حجر الترافرتين الطبيعي بتدرجاته الكريمية الدافئة وملمسه العضوي الهادئ، قطعة نحتية مركزية تلائم الصالات المودرن.",

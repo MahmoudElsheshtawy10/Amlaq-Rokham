@@ -48,8 +48,8 @@
   --font-body: 'Cairo', 'Tajawal', sans-serif;
 
   /* مسارات صور الهيرو وقسم من نحن القابلة للتغيير بسهولة */
-  --hero-bg-image: url('../assets/products/prod-2.jpg');
-  --about-image: url('../assets/products/prod-3.jpg');
+  --hero-bg-image: url('../assets/products/prod-2.webp');
+  --about-image: url('../assets/products/prod-3.webp');
 
   /* الانسيابية والانتقالات */
   --transition-fast: 0.25s cubic-bezier(0.22, 1, 0.36, 1);
@@ -109,7 +109,7 @@ body {
   position: relative;
   background-image: 
     radial-gradient(circle at 50% 0%, rgba(201, 163, 91, 0.04) 0%, transparent 60%),
-    url('../assets/marble-texture.jpg');
+    url('../assets/marble-texture.webp');
   background-repeat: repeat;
   background-size: auto, 700px;
   background-blend-mode: overlay;
@@ -248,7 +248,14 @@ ul, ol {
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  transition: opacity 0.8s ease, visibility 0.8s ease;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+  animation: preloaderAutoFade 0.25s ease 0.05s forwards;
+}
+
+@keyframes preloaderAutoFade {
+  0% { opacity: 1; visibility: visible; }
+  99% { opacity: 0; visibility: visible; pointer-events: none; }
+  100% { opacity: 0; visibility: hidden; pointer-events: none; }
 }
 
 .preloader.fade-out {
@@ -324,7 +331,7 @@ ul, ol {
   width: 0%;
   height: 100%;
   background: var(--gold-gradient);
-  animation: preloaderFill 1.8s ease forwards;
+  animation: preloaderFill 0.45s ease forwards;
 }
 
 @keyframes preloaderFill {
@@ -775,6 +782,15 @@ ul, ol {
   transform: translateY(110%);
 }
 
+.hero-title .hero-city-line {
+  display: block;
+  font-size: clamp(1.35rem, 2.5vw, 2.2rem);
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-top: 0.45rem;
+  letter-spacing: 0;
+}
+
 .highlight-gold {
   background: var(--gold-gradient);
   -webkit-background-clip: text;
@@ -1040,6 +1056,7 @@ ul, ol {
   color: var(--gold);
 }
 
+.feature-info h3,
 .feature-info h4 {
   font-size: 1rem;
   font-weight: 700;
@@ -2411,6 +2428,7 @@ img[src=""], img:not([src]) {
   flex-shrink: 0;
 }
 
+.contact-card-text h3,
 .contact-card-text h4 {
   font-size: 1rem;
   font-weight: 700;

@@ -22,8 +22,8 @@ document.addEventListener('DOMContentLoaded', () => {
     ],
     // تفعيل قسم آراء العملاء (عند توفر تقييمات موثقة من العميل، اجعل القيمة true)
     SHOW_TESTIMONIALS: false, // TODO: set to true when real client reviews are provided
-    HERO_IMAGE: 'assets/products/prod-2.jpg',
-    ABOUT_IMAGE: 'assets/products/prod-3.jpg'
+    HERO_IMAGE: 'assets/products/prod-2.webp',
+    ABOUT_IMAGE: 'assets/products/prod-3.webp'
   };
 
   // التحكم بظهور قسم آراء العملاء وفقاً لإعدادات التكوين
@@ -79,30 +79,13 @@ document.addEventListener('DOMContentLoaded', () => {
   // 2. الشاشة الترحيبية (Preloader)
   // --------------------------------------------------------------------------
   const preloader = document.getElementById('preloader');
-  window.addEventListener('load', () => {
+  if (preloader) {
+    preloader.classList.add('fade-out');
     setTimeout(() => {
-      if (preloader) {
-        preloader.classList.add('fade-out');
-        setTimeout(() => {
-          preloader.style.display = 'none';
-          triggerHeroAnimations();
-        }, 800);
-      } else {
-        triggerHeroAnimations();
-      }
-    }, 600);
-  });
-
-  // في حال تأخر حدث التحميل، نقوم بإنهاء شاشة التحميل تلقائياً
-  setTimeout(() => {
-    if (preloader && !preloader.classList.contains('fade-out')) {
-      preloader.classList.add('fade-out');
-      setTimeout(() => {
-        preloader.style.display = 'none';
-        triggerHeroAnimations();
-      }, 800);
-    }
-  }, 2500);
+      preloader.style.display = 'none';
+    }, 360);
+  }
+  triggerHeroAnimations();
 
   // --------------------------------------------------------------------------
   // 3. شريط تقدم التمرير (Scroll Progress Bar)
@@ -591,11 +574,15 @@ document.addEventListener('DOMContentLoaded', () => {
     const whatsappQuoteText = getProductWhatsappText(product);
     const badgeText = product.marbleBadge || product.marbleType || 'رخام طبيعي فاخر';
     const focusStyle = product.focus ? `style="object-position: ${product.focus};"` : '';
+    const mdImage = product.image.endsWith('.webp') ? product.image.replace('.webp', '-md.webp') : '';
+    const srcsetAttr = mdImage
+      ? `srcset="${mdImage} 720w, ${product.image} 1030w" sizes="(max-width: 767px) 84vw, (max-width: 1023px) 46vw, 390px"`
+      : '';
 
     return `
       <div class="product-card" data-category="${product.category}" data-id="${product.id}">
         <div class="product-image-container">
-          <img src="${product.image}" alt="${product.name}" class="product-img" loading="lazy" ${focusStyle} />
+          <img src="${product.image}" ${srcsetAttr} alt="${product.name}" class="product-img" width="1030" height="1280" loading="lazy" decoding="async" ${focusStyle} />
           <span class="marble-badge">${badgeText}</span>
         </div>
         <div class="product-body">
@@ -725,7 +712,7 @@ document.addEventListener('DOMContentLoaded', () => {
       container.scrollLeft = scrollLeft - walk;
     });
 
-    renderDots();
+    requestAnimationFrame(() => renderDots());
     window.addEventListener('resize', () => {
       setTimeout(renderDots, 250);
     });
