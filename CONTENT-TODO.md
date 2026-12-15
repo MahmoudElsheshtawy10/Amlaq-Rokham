@@ -104,11 +104,11 @@
 ### 8. إعدادات محركات البحث والنطاق (Technical SEO & Search Console)
 - **الحالة الحالية:**
   - تم ضبط جميع الروابط الكانونية وOpen Graph وSchema وملف `sitemap.xml` و`robots.txt` و`CNAME` على النطاق الإنتاجي: `https://amlaq-rokham.com/`.
-  - تم وضع رمز مؤقت للتحقق من ملكية الموقع في Google Search Console: `<meta name="google-site-verification" content="REPLACE_ME" />`.
 - **المطلوب من العميل / المالك:**
-  1. استبدال `REPLACE_ME` برمز التحقق الفعلي من Google Search Console في `index.html`.
-  2. إرسال رابط خريطة الموقع `https://amlaq-rokham.com/sitemap.xml` داخل Google Search Console بعد ربط النطاق المخصص في GitHub Pages.
-  3. (اختياري) استبدال صورة المشاركة `assets/og-image.jpg` (1200x630) بصورة احترافية للمعرض عند توفرها.
+  1. تأكيد نطاق التغطية الفعلي (هل الخدمة تشمل **الطائف ومكة المكرمة فقط** أم **كافة أنحاء المملكة العربية السعودية**؟) لمطابقته بدقة في النصوص الظاهرة وبيانات `areaServed`.
+  2. إثبات ملكية النطاق في Google Search Console (عبر سجل DNS أو وسم `<meta name="google-site-verification">`) وإرسال خريطة الموقع `https://amlaq-rokham.com/sitemap.xml`.
+  3. استبدال رابط تضمين خريطة Google Maps في قسم التواصل (`#contact`) برابط تضمين الموقع الدقيق من Google Business Profile إن وجد.
+  4. (اختياري) استبدال صورة المشاركة `assets/og-image.jpg` (1200x630) بصورة احترافية للمعرض عند توفرها.
 
 ---
 
