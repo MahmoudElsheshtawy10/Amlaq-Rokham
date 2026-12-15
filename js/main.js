@@ -542,13 +542,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const categoryMetadata = {
     sinks: {
       order: 1,
-      name: 'المغاسل والأحواض الرخامية',
+      name: 'مغاسل وأحواض رخام حسب الطلب',
       desc: 'مغاسل فندقية عائمة ومستقلة منحوتة من الرخام والترافرتين الطبيعي، بتصاميم هندسية وحفر مائي متقن.',
       unit: 'تصاميم'
     },
     tables: {
       order: 2,
-      name: 'طاولات وكاونترات حسب الطلب',
+      name: 'طاولات وكاونترات رخام حسب الطلب',
       desc: 'طاولات طعام وضيافة وكاونترات استقبال ومقاهي مخصصة، بالمقاسات والخامة وتفاصيل التضليع التي تناسب مساحتك.',
       unit: 'تصاميم'
     }
@@ -965,6 +965,7 @@ document.addEventListener('DOMContentLoaded', () => {
     currentGalleryIndex = index;
     const item = galleryList[index];
     lightboxImage.src = item.src;
+    lightboxImage.alt = item.title;
     lightboxCaption.textContent = `${item.title} (${currentGalleryIndex + 1} / ${galleryList.length})`;
     lightboxModal.classList.add('open');
     document.body.style.overflow = 'hidden';
