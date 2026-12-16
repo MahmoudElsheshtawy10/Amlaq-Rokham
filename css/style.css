@@ -1372,6 +1372,11 @@ ul, ol {
   margin-top: auto;
 }
 
+.service-card-links {
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+}
+
 .service-link {
   display: inline-flex;
   align-items: center;
@@ -3237,6 +3242,138 @@ img[src=""], img:not([src]) {
     position: static;
     margin-top: 1.5rem;
   }
+}
+
+/* صفحات الخدمات والأدلة */
+.detail-header,
+.detail-footer {
+  background-color: var(--bg-charcoal);
+}
+
+.detail-header {
+  border-block-end: 1px solid var(--gold-border);
+}
+
+.detail-footer {
+  border-block-start: 1px solid var(--gold-border);
+  color: var(--text-secondary);
+}
+
+.detail-header-inner,
+.detail-nav,
+.detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+}
+
+.detail-header-inner {
+  justify-content: space-between;
+  padding-block: 1rem;
+}
+
+.detail-nav a {
+  display: inline-block;
+  padding-block: 0.4rem;
+}
+
+.detail-content {
+  max-width: 66rem;
+  padding-block: clamp(1.5rem, 5vw, 4rem);
+}
+
+.detail-content-narrow {
+  max-width: 54rem;
+}
+
+.detail-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.detail-hero {
+  margin-block-start: 1.25rem;
+  padding-block-end: clamp(1.25rem, 4vw, 2.5rem);
+  border-block-end: 1px solid var(--gold-border);
+}
+
+.detail-hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 4.8vw, 3.5rem);
+  line-height: 1.35;
+  color: var(--text-gold);
+}
+
+.detail-hero p {
+  max-width: 44rem;
+  margin-block-start: 1rem;
+  font-size: 1.125rem;
+}
+
+.detail-actions,
+.detail-related {
+  margin-block-start: 1.25rem;
+}
+
+.detail-actions .btn {
+  white-space: normal;
+  text-align: center;
+}
+
+.detail-section {
+  margin-block-start: 2rem;
+}
+
+.detail-section h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  line-height: 1.45;
+  margin-block-end: 0.65rem;
+}
+
+.detail-section h3 {
+  color: var(--text-gold);
+  margin-block-end: 0.35rem;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 1rem;
+}
+
+.detail-panel {
+  padding: clamp(1rem, 4vw, 1.75rem);
+  background-color: var(--bg-surface);
+  border: 1px solid var(--gold-border);
+  border-radius: var(--radius-lg);
+}
+
+.detail-list {
+  list-style: disc;
+  padding-inline-start: 1.4rem;
+  margin-block: 0.5rem 1rem;
+}
+
+.detail-list li + li {
+  margin-block-start: 0.35rem;
+}
+
+.detail-text-link,
+.detail-breadcrumb a {
+  color: var(--text-gold);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.detail-page a:focus-visible,
+.service-card-links a:focus-visible {
+  outline: 2px solid var(--gold-light);
+  outline-offset: 4px;
 }
 
 /* دعم تفضيلات تقليل الحركة */
